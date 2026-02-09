@@ -1,14 +1,12 @@
-# Complexity into Clarity Blog
+# Complexity into Clarity Blog 📘
 
-This repository contains a personal blog of essays focused on turning complex ideas into clear, actionable insights.
+## Purpose
+Documenting **projects, reflections, and thought processes**.
 
-Approach
-- Write reflective essays that distill complexity into simple models.
-- Use diagrams and short examples to clarify concepts.
-- Iterate posts based on reader feedback.
+## Sample Post: “Urban Flow Observation”
+- **Observation:** Pedestrian movement in city center is chaotic  
+- **Sketch:** images/process_diagram1.png  
+- **Insight:** Patterns emerge when mapping flows into Monads-of-Thought
 
-Structure
-- `essays/` — markdown posts
-- `images/` — illustrations and diagrams
-
-Feel free to add new posts under `essays/` and images under `images/`.
+## Next Step
+Capture your own observation → Sketch → Map → Reflect
